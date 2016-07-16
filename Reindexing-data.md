@@ -7,7 +7,7 @@ When we release new mapping updates its imperative that data is reindexed. Its m
 **Before you start:**
 
 * Make sure the machine is connected to the internet.
-* Make sure that you have updated to the latest source build via `yum update nighthawk`. This will get you the latest mappings/source code to operate nighthawk at the latest version
+* Make sure that you have updated to the latest source build via `yum check-update` then `yum update nighthawk`. This will get you the latest mappings/source code to operate nighthawk at the latest version
 
 **How do you use it?**
 
